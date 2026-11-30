@@ -14,17 +14,4 @@ E-mail: florencia.antia@cienciassociales.edu.uy
 
 ## Database development
 
-Florencia Antía, Cecilia Rossel, Sofía Karsaclian, Sebastián Pineyro, and Melisa Moreno.
-
-## Expert review
-
-| Country | Person(s) |
-|---|---|
-| Argentina | Mora Straschnoy |
-| Chile | Cecilia Osorio |
-| Colombia | Andrés Mora |
-| Peru | Nora Nagels |
-| Paraguay | Reveca Chávez, Rocío Duarte, Cinthia Arrua |
-| Bolivia | Flavia Marco |
-| Guatemala | Humberto Soto |
-| Honduras | María Elena Quilodrán |
+Sofía Karsaclian, Sebastián Pineyro, and Melisa Moreno.

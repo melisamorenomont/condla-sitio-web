@@ -1,10 +1,8 @@
 ---
-title: "Home"
+title: "About"
 ---
 
 :::{.hero-section}
-## About
-
 Conditional Cash Transfers (CCTs) now reach more than 130 million people across Latin America. Families receive a cash transfer on the condition that they comply with specific behavioral requirements, typically sending children to school and taking them to regular health check-ups. In the last 25 years, almost every country in the region has adopted a CCT program of this kind.
 
 It is tempting to treat all of these programs as a single model — conditional cash transfers are conditional cash transfers. They are not. Programs differ enormously in how demanding their behavioral requirements are, how closely compliance is monitored, and how severely non-compliance is sanctioned. Mexico's *Prospera* and Paraguay's *Tekoporã* both condition a cash transfer on school attendance, but one monitors compliance monthly and suspends benefits for missing it, while the other barely monitors at all and relies on persuasion rather than sanctions.

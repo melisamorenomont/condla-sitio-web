@@ -62,3 +62,16 @@ $$
 ## Observations without a stringency index (14 of 336)
 
 Because of how the index is built (a geometric mean of three components, each sensitive to missing information), 14 of the 336 observations do not have a computable `stringency` value: 10 from Bolivia's Bono Juancito Pinto (2006-2015, monitoring frequency not coded), 3 from Costa Rica's Superémonos (2000-2002, education sanctions not coded), and 1 from Panama's Red de Oportunidades (2006). These rows are **not imputed**: they remain missing, both in the downloadable dataset and in the charts under [Explore the Data](explorar.qmd), so as not to assign a stringency level that the available information does not allow us to establish.
+
+## Expert review
+
+| Country | Person(s) |
+|---|---|
+| Argentina | Mora Straschnoy |
+| Chile | Cecilia Osorio |
+| Colombia | Andrés Mora |
+| Peru | Nora Nagels |
+| Paraguay | Reveca Chávez, Rocío Duarte, Cinthia Arrua |
+| Bolivia | Flavia Marco |
+| Guatemala | Humberto Soto |
+| Honduras | María Elena Quilodrán |
