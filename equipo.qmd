@@ -4,13 +4,13 @@ title: "Team"
 
 ## Lead researchers
 
-**Cecilia Rossel** — PhD in Government and Public Administration (Instituto Ortega y Gasset/Universidad Complutense de Madrid), Associate Professor in the Department of Social Sciences at Universidad Católica del Uruguay. Her research addresses the political economy of welfare and social policy, the relationship between citizens and the state, and social protection, welfare, vulnerability and inequality in Latin America.
-
-E-mail: cecilia.rossel@ucu.edu.uy · Website: [ceciliarossel.com](https://ceciliarossel.com)
-
 **Florencia Antía** — PhD in Political Science (Universidade Estadual de Rio de Janeiro), Associate Professor in the Department of Political Science, Facultad de Ciencias Sociales, Universidad de la República, Uruguay. She works on comparative political economy, with a focus on Latin America: social policy, redistributive policy, and the relationship between politics and justice.
 
 E-mail: florencia.antia@cienciassociales.edu.uy
+
+**Cecilia Rossel** — PhD in Government and Public Administration (Instituto Ortega y Gasset/Universidad Complutense de Madrid), Associate Professor in the Department of Social Sciences at Universidad Católica del Uruguay. Her research addresses the political economy of welfare and social policy, the relationship between citizens and the state, and social protection, welfare, vulnerability and inequality in Latin America.
+
+E-mail: cecilia.rossel@ucu.edu.uy · Website: [ceciliarossel.com](https://ceciliarossel.com)
 
 ## Database development
 
