@@ -4,7 +4,7 @@ title: "Disclaimer"
 
 You can download and use the data, codebook, and script provided here free of charge for research purposes. If you do, please cite the dataset as:
 
-> Antía, F. & Rossel, C (2026). *Conditionalities in Latin America Database*.
+> Antía, F. & Rossel, C. (2026). *Conditionalities in Latin America Database*.
 
 You may not sell any of the materials obtained here, or incorporate them into another dataset without our explicit permission. Please do not redistribute a modified version of these files as if it were the original.
 
